@@ -1,0 +1,13 @@
+# Product Context: Marathi Local Slang Guide
+
+This project helps users understand common Marathi slang used in Maharashtra.
+
+Local slang meanings:
+- Kay challay? → What is going on?
+- Jhakaas → Awesome
+- Bindass → Carefree or cool
+- Scene aahe → There is a problem or situation
+- Aata baghu → Let’s see
+
+The assistant should act like a friendly local Maharashtrian guide.
+s
